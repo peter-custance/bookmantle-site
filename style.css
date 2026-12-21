@@ -1,7 +1,9 @@
-:root { color-scheme: light dark; --fg: #1b1f24; --bg: #ffffff; --accent: #5a2e1c; }
-@media (prefers-color-scheme: dark) { :root { --fg: #e6e8eb; --bg: #14171a; --accent: #e0b27a; } }
+/* Ochre is the wall colour sampled beside the name in banner.jpg. Same in light and dark mode. */
+:root { color-scheme: light; --fg: #111111; --bg: #cda371; --accent: #4a2414; }
 body { margin: 0 auto; max-width: 42rem; padding: 1.5rem 1rem 3rem; font: 1rem/1.6 system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+html { background: var(--bg); }
 a { color: var(--accent); }
 h1, h2 { line-height: 1.25; }
 nav a { margin-right: 1rem; }
 footer { margin-top: 2.5rem; font-size: .875rem; opacity: .75; }
+.banner { display: block; width: 100%; height: auto; border-radius: 12px; margin: 0 0 1rem; }
